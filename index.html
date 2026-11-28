@@ -221,10 +221,10 @@
         "url": "https://keeldt.sa/",
         "applicationCategory": "BusinessApplication",
         "operatingSystem": "Web, Android, iOS",
-        "description": "Bilingual (Arabic/English) multi-vendor marketplace and payments platform for Saudi merchants, built at Tamakan with NestJS, Next.js, Prisma, PostgreSQL and Flutter, with Moyasar payments, ZATCA (Fatoora) e-invoicing, merchant settlements and shipping integrations. Full-stack development led by Bilal Arshad.",
+        "description": "Bilingual (Arabic/English) multi-vendor marketplace and payments platform for Saudi merchants, built at Tamakan with NestJS, Next.js, Prisma, PostgreSQL and Flutter, with Moyasar payments, BNPL instalments (Tamara, MisPay, Emkan, Amwal), ZATCA (Fatoora) e-invoicing, merchant settlements and shipping integrations. Full-stack development led by Bilal Arshad.",
         "author": { "@id": "https://bilalarshad.pro/#person" },
         "creator": { "@id": "https://bilalarshad.pro/#person" },
-        "keywords": "Keeld, Keeldt, multi-vendor marketplace, payments platform, Moyasar, ZATCA, NestJS, Next.js, Flutter, Saudi Arabia"
+        "keywords": "Keeld, Keeldt, multi-vendor marketplace, payments platform, Moyasar, Apple Pay, mada, BNPL, Tamara, Tabby, MisPay, Emkan, Amwal, ZATCA, NestJS, Next.js, Flutter, Saudi Arabia"
       }
     ]
   }
@@ -326,7 +326,7 @@
         <dl class="panel" aria-label="Highlights">
           <div><dt>8<small>+</small></dt><dd>Years building</dd></div>
           <div><dt>50<small>+</small></dt><dd>Projects delivered</dd></div>
-          <div><dt>119</dt><dd>Data models in one backend</dd></div>
+          <div><dt>150</dt><dd>Data models in one backend</dd></div>
           <div><dt>95<small>%</small></dt><dd>Customer satisfaction</dd></div>
         </dl>
         <p class="shipped"><b>shipped →</b><span>Saudi Marketplace</span><span>Altadefinizione</span><span>CineBot</span><span>Ramay Translation</span><span>RamayTik</span><span>Cafi</span><span>Xdock</span><span>Easy Eats</span></p>
@@ -356,9 +356,9 @@
             <p>PHP and Laravel projects shipped with 95% customer satisfaction.</p>
           </article>
           <article class="gauge reveal" style="--p:0.82">
-            <div class="dial"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="48"/><circle class="val" cx="60" cy="60" r="48"/></svg><div class="dial-num"><b data-count-to="119">119</b><span>models</span></div></div>
+            <div class="dial"><svg viewBox="0 0 120 120" aria-hidden="true"><circle class="track" cx="60" cy="60" r="48"/><circle class="val" cx="60" cy="60" r="48"/></svg><div class="dial-num"><b data-count-to="150">150</b><span>models</span></div></div>
             <h3>One backend</h3>
-            <p>Marketplace NestJS + Prisma backend across 23 modules.</p>
+            <p>Marketplace NestJS + Prisma backend across 34 modules.</p>
           </article>
         </div>
       </div>
@@ -466,17 +466,17 @@
               the Next.js web app and the APIs the mobile app uses. I also handle payment, e-invoicing and shipping
               integrations, financial settlements and production deployment with Docker.</p>
             <ul class="commit-list">
-              <li>Designed and built the backend with NestJS, Prisma and PostgreSQL: 23 modules and 119 data models covering orders, wallets, settlements, refunds, contracts, promotions, support, reviews and agent commissions.</li>
+              <li>Designed and built the backend with NestJS, Prisma and PostgreSQL: 34 modules and 150 data models covering orders, wallets, settlements, refunds, contracts, promotions, support, reviews and agent commissions.</li>
               <li>Integrated ZATCA (Fatoora) e-invoicing with admin-managed connections, automatic invoice submission, validation and status tracking, in line with Saudi tax rules.</li>
-              <li>Integrated the Moyasar payment gateway (cards, STC Pay) with webhooks, reconciliation, settlement breakdowns and one-step refunds that update orders, merchant wallets and notifications together.</li>
-              <li>Built the merchant settlement engine: weekly payouts, configurable commissions per payment method, per-store shipping and fee splits on multi-store orders, and Excel/PDF settlement statements.</li>
+              <li>Integrated Moyasar (cards, mada, Apple Pay, STC Pay) and BNPL instalments (Tamara, MisPay, Emkan, Amwal) with webhooks, reconciliation and one-step refunds that update orders, wallets and notifications together.</li>
+              <li>Built the settlement engine: weekly payouts, commissions per payment method, fee splits on multi-store orders, a wallet that separates current balance from money in settlement, and Excel/PDF statements.</li>
               <li>Integrated the Mapit shipping API with configurable carrier pricing, a box-packing simulator, waybill PDF generation and recovery when the carrier times out.</li>
               <li>Built REST APIs for the Flutter mobile app, reusing the web checkout and account logic, with paginated lists, server-side filters, database indexes, email-code password recovery and access control for customers, merchants and branches.</li>
               <li>Set up Firebase push notifications that reach each device in the language the user chose there, plus SMS OTP and payment links sent to customers by SMS.</li>
               <li>Added role-based permissions, an audit log with a filter for sensitive actions, merchant suspension rules, protected access to private documents, and digital contract signing for merchants.</li>
               <li>Improved web performance by loading pages only when a link is clicked instead of preloading every link, lazy-loading images, converting uploads to WebP and sharing identical requests. This removed up to 47 background requests per dashboard visit.</li>
               <li>Completed full Arabic/RTL support across the platform, including Arabic numerals and dates, a custom date picker, bilingual emails, invoices and PDFs, and dark mode.</li>
-              <li>Built automatic merchant tiers, product import/export, back-in-stock alerts, product comparison and customer blocking per merchant.</li>
+              <li>Built an agent portal with e-signed contracts, merchant tiers, Excel/CSV product and customer import, AI product translation and live updates over SSE.</li>
             </ul>
           </li>
           <li class="career-item reveal">
@@ -571,14 +571,14 @@
                 </p>
                 <ul>
                   <li>Built a marketplace with separate admin, merchant, branch, agent and customer areas, available on the web and on Android/iOS.</li>
-                  <li>Built payment links, checkout, refunds and wallets, with every amount reconciled against Moyasar and ZATCA-compliant invoices.</li>
+                  <li>Built payment links, checkout, refunds and wallets with cards, Apple Pay and BNPL instalments, reconciled with ZATCA-compliant invoices.</li>
                   <li>Generated bilingual PDF invoices, waybills and settlement statements, plus Excel exports for finance teams.</li>
                   <li>Deployed with Docker Compose behind Caddy, with database backups and migrations.</li>
                 </ul>
               </div>
               <dl class="work-metrics">
-                <div><dt>119</dt><dd>data models</dd></div>
-                <div><dt>23</dt><dd>backend modules</dd></div>
+                <div><dt>150</dt><dd>data models</dd></div>
+                <div><dt>34</dt><dd>backend modules</dd></div>
                 <div><dt>5</dt><dd>role areas</dd></div>
                 <div><dt>AR/EN</dt><dd>full RTL</dd></div>
               </dl>

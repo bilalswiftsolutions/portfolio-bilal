@@ -83,17 +83,17 @@
     settlements and production deployment with Docker.
   </p>
   <ul>
-    <li>Designed and built the backend with NestJS, Prisma and PostgreSQL: 23 modules and 119 data models covering orders, wallets, settlements, refunds, contracts, promotions, support, reviews and agent commissions.</li>
+    <li>Designed and built the backend with NestJS, Prisma and PostgreSQL: 34 modules and 150 data models covering orders, wallets, settlements, refunds, contracts, promotions, support, reviews and agent commissions.</li>
     <li>Integrated ZATCA (Fatoora) e-invoicing with admin-managed connections, automatic invoice submission, validation and status tracking, in line with Saudi tax rules.</li>
-    <li>Integrated the Moyasar payment gateway (cards, STC Pay) with webhooks, reconciliation, settlement breakdowns and one-step refunds that update orders, merchant wallets and notifications together.</li>
-    <li>Built the merchant settlement engine: weekly payouts, configurable commissions per payment method, per-store shipping and fee splits on multi-store orders, and Excel/PDF settlement statements.</li>
+    <li>Integrated Moyasar (cards, mada, Apple Pay, STC Pay) and BNPL instalments (Tamara, MisPay, Emkan, Amwal) with webhooks, reconciliation and one-step refunds that update orders, wallets and notifications together.</li>
+    <li>Built the settlement engine: weekly payouts, commissions per payment method, fee splits on multi-store orders, a wallet that separates current balance from money in settlement, and Excel/PDF statements.</li>
     <li>Integrated the Mapit shipping API with configurable carrier pricing, a box-packing simulator, waybill PDF generation and recovery when the carrier times out.</li>
     <li>Built REST APIs for the Flutter mobile app, reusing the web checkout and account logic, with paginated lists, server-side filters, database indexes, email-code password recovery and access control for customers, merchants and branches.</li>
     <li>Set up Firebase push notifications that reach each device in the language the user chose there, plus SMS OTP and payment links sent to customers by SMS.</li>
     <li>Added role-based permissions, an audit log with a filter for sensitive actions, merchant suspension rules, protected access to private documents, and digital contract signing for merchants.</li>
     <li>Improved web performance by loading pages only when a link is clicked instead of preloading every link, lazy-loading images, converting uploads to WebP and sharing identical requests. This removed up to 47 background requests per dashboard visit.</li>
     <li>Completed full Arabic/RTL support across the platform, including Arabic numerals and dates, a custom date picker, bilingual emails, invoices and PDFs, and dark mode.</li>
-    <li>Built automatic merchant tiers, product import/export, back-in-stock alerts, product comparison and customer blocking per merchant.</li>
+    <li>Built an agent portal with e-signed contracts, merchant tiers, Excel/CSV product and customer import, AI product translation and live updates over SSE.</li>
   </ul>
 
   <p class="job-title section-tight">Lead Software Developer — (10/2024 – 06/2026)</p>
