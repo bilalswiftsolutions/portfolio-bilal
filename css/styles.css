@@ -1246,3 +1246,12 @@ main > section.section { position: relative; }
 :root[data-calm="1"] .chase { display: none !important; }
 @media (max-width: 640px) { .roof-bit.pose-recline { width: 132px; } .chase .ch-cat { width: 50px; } .chase .ch-mouse { width: 34px; } }
 .roof-bit.pose-wave .g-arm { transform-box: fill-box; transform-origin: 15% 90%; animation: wave 1.2s ease-in-out infinite; }
+.work-private { padding: 5px 11px; border-radius: 7px; border: 1px dashed currentColor; font: 600 11px var(--mono); letter-spacing: 0.04em; text-transform: uppercase; opacity: 0.85; }
+.work--feature .work-private { color: #fff; }
+.ws-private { position: relative; display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 10; overflow: hidden; background: linear-gradient(135deg, var(--surface-2), var(--surface)); }
+.ws-skel { position: absolute; inset: 18px; display: grid; grid-template-columns: 1fr 2fr 2fr; grid-template-rows: 28px 1fr 1fr; gap: 12px; filter: blur(3px); opacity: 0.7; }
+.ws-skel i { border-radius: 10px; background: var(--line); }
+.ws-skel i:first-child { grid-row: 1 / -1; }
+.ws-skel i:nth-child(2) { grid-column: 2 / -1; background: var(--line-strong); }
+.ws-skel i:nth-child(n+5) { display: none; }
+.ws-private b { position: relative; padding: 9px 16px; border-radius: 999px; background: var(--surface); box-shadow: 0 0 0 1px var(--line), 0 8px 20px -10px rgba(120, 60, 20, 0.4); font: 500 12px var(--mono); color: var(--muted); }
